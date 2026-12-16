@@ -216,7 +216,7 @@ $$('.cat[data-filter]').forEach((c) => c.addEventListener('click', () => {
 }));
 
 /* ---------- favoritos com explosão de pontinhos ---------- */
-const burstColors = ['#c2603d', '#d9a441', '#5f6b3f', '#e3a49a'];
+const burstColors = ['#6b4aa0', '#c9a24c', '#2f6f5e', '#b9a6d9'];
 $$('.fav').forEach((b) => b.addEventListener('click', () => {
   const on = b.getAttribute('aria-pressed') !== 'true';
   b.setAttribute('aria-pressed', on);
@@ -363,13 +363,13 @@ go(0);
         ctx.quadraticCurveTo(pts[i].x, pts[i].y, mx, my);
       }
       ctx.lineTo(pts[N - 1].x, pts[N - 1].y);
-      ctx.strokeStyle = `rgba(194, 96, 61, ${0.85 * alpha})`;
+      ctx.strokeStyle = `rgba(107, 74, 160, ${0.85 * alpha})`;
       ctx.lineWidth = 2.2;
       ctx.lineCap = 'round';
       ctx.stroke();
       // pontinha do fio, um pouco desfiada
       const end = pts[N - 1];
-      ctx.fillStyle = `rgba(194, 96, 61, ${0.85 * alpha})`;
+      ctx.fillStyle = `rgba(107, 74, 160, ${0.85 * alpha})`;
       ctx.beginPath();
       ctx.arc(end.x, end.y, 2.6, 0, Math.PI * 2);
       ctx.fill();
